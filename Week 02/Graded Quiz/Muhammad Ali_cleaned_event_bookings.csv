@@ -1,0 +1,106 @@
+Booking_ID,Booking_Date,Event_Name,Event_Type,Campus,Tickets,Ticket_Price,Discount,Attendee_Type,Gross_Income,Net_Income
+BK1001,5/1/2026,Python Workshop,Workshop,Islamabad,1,1100,0,Student,1100,1100
+BK1002,6/8/2026,Startup Pitch Night,Networking,Multan,2,900,5,Professional,1800,1710
+BK1003,7/15/2026,CV Review Clinic,Career,Peshawar,3,600,10,Faculty,1800,1620
+BK1004,8/22/2026,AI Bootcamp,Workshop,Lahore,4,2500,15,Alumni,10000,8500
+BK1005,9/2/2026,Design Thinking Lab,Workshop,Karachi,1,1600,0,Student,1600,1600
+BK1006,5/9/2026,Data Challenge,Competition,Islamabad,2,1150,5,Faculty,2300,2185
+BK1007,6/16/2026,Career Fair,Career,Multan,3,300,10,Alumni,900,810
+BK1008,7/23/2026,Industry Meetup,Networking,Peshawar,4,1100,5,Student,4400,4180
+BK1009,8/3/2026,AI Bootcamp,Workshop,Lahore,1,2700,0,Professional,2700,2700
+BK1010,9/10/2026,Design Thinking Lab,Workshop,Karachi,2,1500,5,Unknown,3000,2850
+BK1011,5/17/2026,Data Challenge,Competition,Islamabad,3,1800,10,Student,5400,4860
+BK1013,7/4/2026,Industry Meetup,Networking,Islamabad,1,1000,0,Faculty,1000,1000
+BK1014,8/11/2026,Python Workshop,Workshop,Multan,2,1200,5,Alumni,2400,2280
+BK1015,9/18/2026,Startup Pitch Night,Networking,Peshawar,3,1000,10,Student,3000,2700
+BK1016,5/25/2026,CV Review Clinic,Career,Lahore,4,400,15,Faculty,1600,1360
+BK1018,7/12/2026,Industry Meetup,Networking,Islamabad,2,1200,5,Student,2400,2280
+BK1019,8/19/2026,Python Workshop,Workshop,Multan,3,1150,10,Professional,3450,3105
+BK1020,9/26/2026,Startup Pitch Night,Networking,Peshawar,4,900,15,Faculty,3600,3060
+BK1021,5/6/2026,CV Review Clinic,Career,Lahore,1,600,5,Student,600,570
+BK1022,6/13/2026,AI Bootcamp,Workshop,Karachi,2,2500,5,Professional,5000,4750
+BK1023,7/20/2026,Design Thinking Lab,Workshop,Lahore,3,1600,10,Unknown,4800,4320
+BK1024,8/27/2026,Data Challenge,Competition,Karachi,4,1900,15,Alumni,7600,6460
+BK1025,9/7/2026,Startup Pitch Night,Networking,Islamabad,1,800,0,Student,800,800
+BK1026,5/14/2026,CV Review Clinic,Career,Multan,2,500,5,Faculty,1000,950
+BK1027,6/21/2026,AI Bootcamp,Workshop,Peshawar,3,2700,10,Alumni,8100,7290
+BK1028,7/1/2026,Design Thinking Lab,Workshop,Lahore,4,1500,15,Student,6000,5100
+BK1029,8/8/2026,Data Challenge,Competition,Karachi,1,1800,0,Professional,1800,1800
+BK1030,9/15/2026,Career Fair,Career,Islamabad,2,500,5,Faculty,1000,950
+BK1031,5/22/2026,Industry Meetup,Networking,Multan,3,1000,10,Student,3000,2700
+BK1032,6/2/2026,Python Workshop,Workshop,Peshawar,4,1150,15,Professional,4600,3910
+BK1033,7/9/2026,Design Thinking Lab,Workshop,Lahore,1,1700,0,Faculty,1700,1700
+BK1034,8/16/2026,Data Challenge,Competition,Peshawar,2,1700,5,Alumni,3400,3230
+BK1035,9/23/2026,Career Fair,Career,Lahore,3,400,10,Student,1200,1080
+BK1036,5/3/2026,Industry Meetup,Networking,Karachi,4,1200,15,Unknown,4800,4080
+BK1037,6/10/2026,Python Workshop,Workshop,Islamabad,1,1100,0,Alumni,1100,1100
+BK1039,8/24/2026,CV Review Clinic,Career,Peshawar,3,600,10,Professional,1800,1620
+BK1040,9/4/2026,AI Bootcamp,Workshop,Lahore,4,2500,15,Faculty,10000,8500
+BK1041,5/11/2026,Industry Meetup,Networking,Karachi,1,1100,0,Student,1100,1100
+BK1042,6/18/2026,Python Workshop,Workshop,Islamabad,2,1300,5,Professional,2600,2470
+BK1044,8/5/2026,CV Review Clinic,Career,Peshawar,4,500,15,Alumni,2000,1700
+BK1045,9/12/2026,AI Bootcamp,Workshop,Multan,1,1150,0,Student,1150,1150
+BK1046,5/19/2026,Design Thinking Lab,Workshop,Peshawar,2,1500,5,Faculty,3000,2850
+BK1047,6/26/2026,Data Challenge,Competition,Lahore,3,1800,5,Alumni,5400,5130
+BK1048,7/6/2026,Career Fair,Career,Karachi,4,500,15,Student,2000,1700
+BK1049,8/13/2026,CV Review Clinic,Career,Islamabad,1,400,0,Unknown,400,400
+BK1050,9/20/2026,AI Bootcamp,Workshop,Multan,2,2600,5,Faculty,5200,4940
+BK1051,5/27/2026,Design Thinking Lab,Workshop,Peshawar,3,1700,10,Student,5100,4590
+BK1052,6/7/2026,Data Challenge,Competition,Lahore,4,1700,15,Professional,6800,5780
+BK1053,7/14/2026,Career Fair,Career,Karachi,1,400,0,Faculty,400,400
+BK1054,8/21/2026,Industry Meetup,Networking,Islamabad,2,1200,5,Alumni,2400,2280
+BK1055,9/1/2026,Python Workshop,Workshop,Multan,3,1100,10,Student,3300,2970
+BK1056,5/8/2026,Startup Pitch Night,Networking,Islamabad,4,900,15,Faculty,3600,3060
+BK1057,6/15/2026,Data Challenge,Competition,Multan,1,1900,0,Alumni,1900,1900
+BK1058,7/22/2026,Career Fair,Career,Peshawar,2,1150,5,Student,2300,2185
+BK1059,8/2/2026,Industry Meetup,Networking,Lahore,3,1100,10,Professional,3300,2970
+BK1060,9/9/2026,Python Workshop,Workshop,Karachi,4,1300,5,Faculty,5200,4940
+BK1061,5/16/2026,Startup Pitch Night,Networking,Islamabad,1,800,0,Student,800,800
+BK1062,6/23/2026,CV Review Clinic,Career,Multan,2,500,5,Unknown,1000,950
+BK1063,7/3/2026,AI Bootcamp,Workshop,Peshawar,3,2700,10,Faculty,8100,7290
+BK1065,9/17/2026,Python Workshop,Workshop,Karachi,1,1200,0,Student,1200,1200
+BK1066,5/24/2026,Startup Pitch Night,Networking,Islamabad,2,1000,5,Faculty,2000,1900
+BK1067,6/4/2026,CV Review Clinic,Career,Karachi,3,400,10,Alumni,1200,1080
+BK1068,7/11/2026,AI Bootcamp,Workshop,Islamabad,4,2600,15,Student,10400,8840
+BK1069,8/18/2026,Design Thinking Lab,Workshop,Multan,1,1700,0,Professional,1700,1700
+BK1070,9/25/2026,Data Challenge,Competition,Peshawar,2,1700,5,Faculty,3400,3230
+BK1071,5/5/2026,Career Fair,Career,Lahore,3,1150,10,Student,3450,3105
+BK1072,6/12/2026,Industry Meetup,Networking,Karachi,4,1200,15,Professional,4800,4080
+BK1073,7/19/2026,AI Bootcamp,Workshop,Islamabad,1,2500,5,Faculty,2500,2375
+BK1074,8/26/2026,Design Thinking Lab,Workshop,Multan,2,1600,5,Alumni,3200,3040
+BK1075,9/6/2026,Data Challenge,Competition,Peshawar,3,1900,10,Student,5700,5130
+BK1076,5/13/2026,Career Fair,Career,Lahore,4,300,15,Faculty,1200,1020
+BK1077,6/20/2026,Industry Meetup,Networking,Karachi,1,1100,0,Alumni,1100,1100
+BK1078,7/27/2026,Python Workshop,Workshop,Lahore,2,1300,5,Student,2600,2470
+BK1079,8/7/2026,Startup Pitch Night,Networking,Karachi,3,800,10,Professional,2400,2160
+BK1080,9/14/2026,CV Review Clinic,Career,Islamabad,4,500,15,Faculty,2000,1700
+BK1081,5/21/2026,Career Fair,Career,Multan,1,500,0,Student,500,500
+BK1082,6/1/2026,Industry Meetup,Networking,Peshawar,2,1000,5,Professional,2000,1900
+BK1083,7/8/2026,Python Workshop,Workshop,Lahore,3,1200,10,Faculty,3600,3240
+BK1084,8/15/2026,Startup Pitch Night,Networking,Karachi,4,1000,15,Alumni,4000,3400
+BK1085,9/22/2026,CV Review Clinic,Career,Islamabad,1,400,0,Student,400,400
+BK1086,5/2/2026,AI Bootcamp,Workshop,Multan,2,2600,5,Faculty,5200,4940
+BK1087,6/9/2026,Design Thinking Lab,Workshop,Peshawar,3,1700,10,Alumni,5100,4590
+BK1088,7/16/2026,Data Challenge,Competition,Lahore,4,1700,15,Student,6800,5780
+BK1089,8/23/2026,Startup Pitch Night,Networking,Peshawar,1,900,0,Professional,900,900
+BK1090,9/3/2026,CV Review Clinic,Career,Lahore,2,600,5,Faculty,1200,1140
+BK1091,5/10/2026,AI Bootcamp,Workshop,Karachi,3,2500,10,Student,7500,6750
+BK1092,6/17/2026,Design Thinking Lab,Workshop,Islamabad,4,1600,15,Professional,6400,5440
+BK1093,7/24/2026,Data Challenge,Competition,Multan,1,1900,0,Faculty,1900,1900
+BK1094,8/4/2026,Career Fair,Career,Peshawar,2,300,5,Alumni,600,570
+BK1095,9/11/2026,Industry Meetup,Networking,Lahore,3,1100,10,Student,3300,2970
+BK1096,5/18/2026,Python Workshop,Workshop,Karachi,4,1300,15,Faculty,5200,4420
+BK1097,6/25/2026,Design Thinking Lab,Workshop,Islamabad,1,1500,0,Alumni,1500,1500
+BK1098,7/5/2026,Data Challenge,Competition,Multan,2,1800,5,Student,3600,3420
+BK1099,8/12/2026,Career Fair,Career,Peshawar,3,500,5,Professional,1500,1425
+BK1100,9/19/2026,Industry Meetup,Networking,Multan,4,1000,15,Faculty,4000,3400
+BK1101,5/26/2026,Python Workshop,Workshop,Peshawar,1,1200,0,Student,1200,1200
+BK1102,6/6/2026,Startup Pitch Night,Networking,Lahore,2,1000,5,Professional,2000,1900
+BK1103,7/13/2026,CV Review Clinic,Career,Karachi,3,400,10,Faculty,1200,1080
+BK1104,8/20/2026,AI Bootcamp,Workshop,Islamabad,4,2600,15,Alumni,10400,8840
+BK1105,9/27/2026,Industry Meetup,Networking,Multan,1,1200,0,Student,1200,1200
+BK1106,5/7/2026,Python Workshop,Workshop,Peshawar,2,1100,5,Faculty,2200,2090
+BK1107,6/14/2026,Startup Pitch Night,Networking,Lahore,3,900,10,Alumni,2700,2430
+BK1108,7/21/2026,CV Review Clinic,Career,Karachi,4,600,15,Student,2400,2040
+BK1109,8/1/2026,AI Bootcamp,Workshop,Islamabad,1,2500,0,Professional,2500,2500
+BK1110,9/8/2026,Design Thinking Lab,Workshop,Multan,2,1600,5,Faculty,3200,3040

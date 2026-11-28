@@ -1,0 +1,11 @@
+Station_ID,Station_Name,Zone,Dock_Capacity
+ST01,City Hall,Central,24
+ST02,Museum Square,Central,18
+ST03,University Gate,North,22
+ST04,Sports Complex,North,20
+ST05,River Park,East,16
+ST06,East Market,East,18
+ST07,Old Bazaar,West,17
+ST08,West Hospital,West,19
+ST09,Garden Road,South,15
+ST10,South Bus Stand,South,21

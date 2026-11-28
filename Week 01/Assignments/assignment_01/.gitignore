@@ -1,0 +1,5 @@
+*.docx
+*.pdf
+_build_submission.py
+_submission_assets
+__pycache__
