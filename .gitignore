@@ -1,5 +1,36 @@
+# Documents
 *.docx
 *.pdf
+
+# Submission artifacts
 _build_submission.py
-_submission_assets
-__pycache__
+_submission_assets/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.json
+# Generated images
+*.png
+*.jpeg
+*.jpg
+
+# Archives
+*.zip
